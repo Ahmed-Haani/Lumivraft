@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lumivraft is a private, browser-based creative workspace for image, design, and code.">
+<title>Lumivraft — Creative workspace</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/workspace.css">
+</head>
+<body>
+<header>
+<button class="logo" onclick="go('home')" aria-label="Lumivraft overview">
+<span class="mark">
+</span>Lumivraft</button>
+<span class="division">
+</span>
+<span id="context" class="context">Workspace</span>
+<span class="spacer">
+</span>
+<span class="local">
+<i>
+</i>Local processing</span>
+<button class="settings" id="settings" aria-label="Workspace settings">
+</button>
+</header>
+<main>
+<div id="app">
+</div>
+<p class="status" id="status" role="status">
+</p>
+<footer>
+<b>Lumivraft</b>
+<a href="Lumivraft-Project.zip" download="Lumivraft-Project.zip" id="sourceLink" title="Save the editable HTML, CSS, JavaScript and assets">Download project (.zip)</a>
+<span>v3.0</span>
+</footer>
+</main>
+<dialog id="prefs">
+<h2>Workspace settings</h2>
+<label for="theme">Appearance</label>
+<select id="theme">
+<option value="dark">Graphite</option>
+<option value="light">Light</option>
+<option value="oled">OLED black</option>
+</select>
+<p>Your images stay on this device. Theme and favorites are saved in this browser.</p>
+<form method="dialog">
+<button>Done</button>
+</form>
+</dialog>
+<template id="overviewTemplate">
+<section class="hero">
+<div class="heroText">
+<div class="eyebrow">
+<span data-icon="spark">
+</span> CREATIVE WORKSPACE</div>
+<h1>Create without<br>
+<em>limits.</em>
+</h1>
+<p>Pull a palette from a photo. Give a screenshot a frame. Turn a gradient into CSS.</p>
+</div>
+<div class="heroSamples" aria-label="Interactive gradient preview">
+<div class="printSheet" id="printSheet">
+<div class="printSun">
+</div>
+<div class="printRidge">
+</div>
+<div class="printRidge front">
+</div>
+<strong id="printTitle">Afterglow</strong>
+</div>
+<div class="sampleControls">
+<div class="sampleChoices" role="group" aria-label="Gradient presets">
+</div>
+<button class="editGradient" id="editGradient">Edit gradient</button>
+</div>
+</div>
+</section>
+<section class="directory">
+<div class="row">
+<h2>Tool library <span class="count" id="count">
+</span>
+</h2>
+<label class="search">
+<span data-icon="search">
+</span>
+<input type="search" id="search" aria-label="Search tools" placeholder="Search tools…">
+</label>
+</div>
+<div class="filters" id="filters">
+</div>
+<div class="grid" id="grid">
+</div>
+</section>
+</template>
+<script src="js/core.js" defer>
+</script>
+<script src="js/editors/image.js" defer>
+</script>
+<script src="js/editors/mockup.js" defer>
+</script>
+<script src="js/editors/motion.js" defer>
+</script>
+<script src="js/editors/palette.js" defer>
+</script>
+<script src="js/editors/gradient.js" defer>
+</script>
+<script src="js/vendor/qr-encoder.js" defer>
+</script>
+<script src="js/editors/qr.js" defer>
+</script>
+<script src="js/editors/typography.js" defer>
+</script>
+<script src="js/editors/background-remover.js" defer>
+</script>
+<script src="js/editors/brand-kit.js" defer>
+</script>
+<script src="js/editors/glass.js" defer>
+</script>
+<script src="js/editors/button.js" defer>
+</script>
+<script src="js/overview.js" defer>
+</script>
+<script src="js/app.js" defer>
+</script>
+</body>
+</html>
